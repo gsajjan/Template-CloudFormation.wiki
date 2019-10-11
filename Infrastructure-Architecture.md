@@ -1,1 +1,0 @@
-# VPC Infrastructure Architecture
